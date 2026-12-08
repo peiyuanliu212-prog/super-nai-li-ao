@@ -1038,7 +1038,7 @@ h1{font-size:clamp(44px,6vw,78px)}
 <div class="title-layer" id="intro"><div class="introcopy"><span class="eng" lang="en">SUPER NAI LI AO</span><h1>超级奶里傲</h1><p>顶砖块，捡金币，一路笑到终点！</p><p class="recordline" id="recordline" style="font-size:11px;line-height:1.4;word-break:keep-all;margin:2px 0 4px;opacity:.78;"></p><div class="intro-btns"><button class="action" id="start" disabled><i class="playicon"></i><span>开始冒险</span></button></div></div><div id="levellist"></div><div class="introart"><canvas id="poster" aria-label="捧腹大笑的黄色主角"></canvas></div><i class="haha">HA!</i></div>
 <div class="modal" id="modal" hidden><div class="card"><label id="cardcap"></label><h2 id="cardtitle"></h2><p id="carddesc"></p><button id="next" class="action" hidden>下一关</button><button id="primary" class="action"></button><button id="restart" class="secondary" hidden>重新开始</button><button id="home" class="secondary">返回主页</button></div></div></div></div>
 <!-- 第三轮: 本地数据面板 -->
-<div class="modal" id="datapanel" hidden style="z-index:30"><div class="card" style="max-height:90vh;overflow-y:auto"><label>本地数据面板</label><h2>盲测数据（只读）</h2><div id="datapanel-body" style="font-size:12px;line-height:1.7;word-break:keep-all;"></div><button id="datapanel-close" class="secondary">关闭</button></div></div><div class="modal" id="settings-modal" hidden style="z-index:30"><div class="modal-inner"><h2>⚙ 设置</h2><div class="row"><span class="label">音效</span><div class="switch" id="sw-sound"></div></div><div class="row"><span class="label">震动</span><div class="switch" id="sw-vibrate"></div></div><div class="row"><span class="label">按键大小</span><div><button class="tool" id="btn-size-s">小</button> <button class="tool" id="btn-size-m">中</button> <button class="tool" id="btn-size-l">大</button></div></div><div class="row"><span class="label">新关默认跑步</span><div class="switch" id="sw-rundefault"></div></div><div class="row"><span class="label">清除本地存档</span><button class="tool" id="btn-clear-local" style="background:#e05555;color:#fff">清除</button></div><div class="row"><span class="label">云短码</span><div><button class="tool" id="btn-export-code">导出</button> <button class="tool" id="btn-import-code">导入</button></div></div><div class="row"><span class="label">删档重开</span><button class="tool" id="btn-wipe-all" style="background:#e05555;color:#fff">删档</button></div><div class="row"><span class="label">版本</span><span class="val">v1.7 · 大笑山谷</span></div><div style="margin-top:14px;text-align:center"><button class="action" id="settings-close">关闭</button></div></div></div>
+<div class="modal" id="datapanel" hidden style="z-index:30"><div class="card" style="max-height:90vh;overflow-y:auto"><label>本地数据面板</label><h2>盲测数据（只读）</h2><div id="datapanel-body" style="font-size:12px;line-height:1.7;word-break:keep-all;"></div><button id="datapanel-close" class="secondary">关闭</button></div></div><div class="modal" id="settings-modal" hidden style="z-index:30"><div class="modal-inner"><h2>⚙ 设置</h2><div class="row"><span class="label">音效</span><div class="switch" id="sw-sound"></div></div><div class="row"><span class="label">震动</span><div class="switch" id="sw-vibrate"></div></div><div class="row"><span class="label">按键大小</span><div><button class="tool" id="btn-size-s">小</button> <button class="tool" id="btn-size-m">中</button> <button class="tool" id="btn-size-l">大</button></div></div><div class="row"><span class="label">新关默认跑步</span><div class="switch" id="sw-rundefault"></div></div><div class="row"><span class="label">清除本地存档</span><button class="tool" id="btn-clear-local" style="background:#e05555;color:#fff">清除</button></div><div class="row"><span class="label">云短码</span><div><button class="tool" id="btn-export-code">导出</button> <button class="tool" id="btn-import-code">导入</button></div></div><div class="row"><span class="label">删档重开</span><button class="tool" id="btn-wipe-all" style="background:#e05555;color:#fff">删档</button></div><div class="row"><span class="label">版本</span><span class="val">v1.9.3 · 超级奶里傲</span></div><div style="margin-top:14px;text-align:center"><button class="action" id="settings-close">关闭</button></div></div></div>
 <div class="modal" id="leaderboard-modal" hidden style="z-index:30"><div class="modal-inner"><h2>🏆 排行榜</h2><div class="lb-tabs" id="lb-tabs"></div><div id="lb-body" style="min-height:120px"></div><div class="row" id="lb-me-row" hidden><span class="lb-rank me" id="lb-me-rank">--</span><span class="lb-name me">我</span><span class="lb-score me" id="lb-me-score">0</span></div><div id="lb-offline-hint" style="font-size:11px;color:#8a8a8a;margin-top:10px;text-align:center" hidden>本地战绩 · 未连接云端</div><div style="margin-top:14px;text-align:center"><button class="action" id="leaderboard-close">关闭</button></div></div></div>
 <div class="modal" id="atlas-modal" hidden style="z-index:30"><div class="modal-inner"><h2>🎨 表情图鉴</h2><div style="font-size:12px;opacity:.78;margin-bottom:8px">糖果余额: 🍬 <b id="atlas-candies">0</b></div><div class="skin-grid" id="skin-grid"></div><div style="margin-top:14px;text-align:center"><button class="action" id="atlas-close">关闭</button></div></div></div><div class="modal" id="poster-modal" hidden style="z-index:30"><div class="card" style="max-height:90vh;overflow-y:auto;text-align:center"><label>战报海报</label><div id="poster-holder" style="margin:10px 0"></div><button id="poster-close" class="secondary">关闭</button></div></div>
 <div class="touch"><div><button data-key="left" aria-label="向左移动">◀</button><button data-key="right" aria-label="向右移动">▶</button></div><div class="abpad"><button data-key="run" class="runbtn" aria-label="B 跑步键">B</button><button data-key="jump" class="jumpbtn" aria-label="A 跳跃键">A</button></div></div>
@@ -2538,11 +2538,31 @@ function beginAd(site) {
   const pending = { token, site, ts: Date.now(), base: 0, settled: false, expired: false };
   pendingAds.push(pending);
   savePendingAds();
-  // mock: 直接补发（无真实平台）
-  setTimeout(() => settleAd(token, 50), 100);
-  incrementAdDaily(today);
-  if (site === AD_SITES.RESPAWN) v17AdUsed.respawn = true;
-  if (site === AD_SITES.CLEAR) v17AdUsed.clear = true;
+  // v1.9.3: 走真实激励视频（此前是 100ms mock，从不调平台广告，故广告收入恒为 0）
+  const _api = window.ColorboxAI && window.ColorboxAI.vatask && window.ColorboxAI.vatask.completeRewardVideo;
+  if (typeof _api !== 'function') {
+    pendingAds = pendingAds.filter(q => q.token !== token); savePendingAds();
+    say('请在虎扑 App 内观看广告', 2.0);
+    return null;
+  }
+  if (adInFlight) { say('广告正在播放…', 1.5); return null; }
+  adInFlight = true;
+  _api().then(res => {
+    adInFlight = false;
+    if (res && res.code === 200 && res.data && res.data.rewarded) {
+      settleAd(token, 50);
+      incrementAdDaily(today);
+      if (site === AD_SITES.RESPAWN) v17AdUsed.respawn = true;
+      if (site === AD_SITES.CLEAR) v17AdUsed.clear = true;
+    } else {
+      pendingAds = pendingAds.filter(q => q.token !== token); savePendingAds();
+      say((res && res.message) || '广告未完成，未发放奖励', 2.0);
+    }
+  }).catch(() => {
+    adInFlight = false;
+    pendingAds = pendingAds.filter(q => q.token !== token); savePendingAds();
+    say('广告拉起失败，请稍后再试', 2.0);
+  });
   const brBtn = document.createElement('button'); brBtn.textContent = '📋 战报'; brBtn.onclick = () => { try { generateBattleReport(); } catch(e) {} }; modal.appendChild(brBtn);
   return token;
 }
@@ -3278,7 +3298,7 @@ function rollDance() {
   danceState.challengeId = levelKey; // 新挑战 id
   danceState.consumed = false;
   // 先尝试恢复（刷新不重抽）
-  if (false && restoreDanceRoll()) { // TRIAL-ONLY: always fresh roll
+  if (restoreDanceRoll()) {
     if (danceState.hit && !danceState.consumed) spawnDanceFrogs();
     return;
   }
@@ -3489,6 +3509,25 @@ function buyDecorByAd(id) {
   openAdForDecor(item.id, token, beforeAd);
 }
 
+// v1.9.3: 真实激励视频（此前 showAd 根本不存在，装扮广告走了“直接发”兜底；且 beginAd 是 mock，从不调平台广告）
+// 只有 code===200 且 data.rewarded===true 才算奖励到账；失败只提示、不补发（平台技能口径）。
+let adInFlight = false;
+function showAd(opts) {
+  const api = window.ColorboxAI && window.ColorboxAI.vatask && window.ColorboxAI.vatask.completeRewardVideo;
+  if (typeof api !== 'function') { say('请在虎扑 App 内观看广告', 2.0); return; }
+  if (adInFlight) { say('广告正在播放…', 1.5); return; }
+  adInFlight = true;
+  try {
+    api().then(res => {
+      adInFlight = false;
+      if (res && res.code === 200 && res.data && res.data.rewarded) {
+        if (opts && typeof opts.onComplete === 'function') opts.onComplete();
+      } else {
+        say((res && res.message) || '广告未完成，未发放奖励', 2.0);
+      }
+    }).catch(() => { adInFlight = false; say('广告拉起失败，请稍后再试', 2.0); });
+  } catch (e) { adInFlight = false; say('广告拉起失败，请稍后再试', 2.0); }
+}
 function openAdForDecor(id, token, beforeAd) {
   const site = 'DECOR_' + id.toUpperCase();
   // 走 v1.7 广告状态机
@@ -3806,13 +3845,15 @@ function drawDecorPanel() {
   // 标题
   ctx.fillStyle = '#333'; ctx.font = 'bold 16px sans-serif'; ctx.textAlign = 'left';
   ctx.fillText('🎨 装扮', px + 12, py + 22);
-  // 奶糖余额
-  ctx.font = '12px sans-serif'; ctx.fillStyle = '#888';
-  ctx.fillText('🍬 ' + candies + ' 颗', px + pw - 80, py + 22);
-  // 广告剩余
-  ctx.fillText('📺 ' + decorPanelAdLeft + '/5', px + pw - 45, py + 22);
-  // 关闭按钮
-  ctx.fillStyle = '#c00'; ctx.fillRect(px + pw - 16, py + 6, 10, 10);
+  // 奶糖余额 / 广告剩余（右对齐分栏，不与关闭按钮重叠）
+  ctx.font = '12px sans-serif'; ctx.fillStyle = '#888'; ctx.textAlign = 'right';
+  ctx.fillText('🍬 ' + candies + ' 颗', px + pw - 96, py + 22);
+  ctx.fillText('📺 ' + decorPanelAdLeft + '/5', px + pw - 44, py + 22);
+  ctx.textAlign = 'left';
+  // 关闭按钮（28x28，带 ×）
+  ctx.fillStyle = '#c00'; roundRect(ctx, px + pw - 36, py + 4, 28, 28, 6); ctx.fill();
+  ctx.fillStyle = '#fff'; ctx.font = 'bold 18px sans-serif'; ctx.textAlign = 'center';
+  ctx.fillText('×', px + pw - 22, py + 24); ctx.textAlign = 'left';
 
   // 7 个商品（网格 2x4）
   const items = DECOR_ITEMS;
@@ -3849,9 +3890,9 @@ function drawDecorPanel() {
 function clickDecorPanel(x, y) {
   if (!decorPanelOpen) return false;
   const px = 40, py = 20, pw = W - 80, ph = H - 40;
-  // 关闭按钮
-  if (x >= px + pw - 16 && x <= px + pw - 6 && y >= py + 6 && y <= py + 16) {
-    decorPanelOpen = false; return true;
+  // 关闭按钮（28x28，与绘制一致）
+  if (x >= px + pw - 36 && x <= px + pw - 8 && y >= py + 4 && y <= py + 32) {
+    closeDecorPanel(); return true;
   }
   // 7 商品
   const cellW = (pw - 20) / 3, cellH = 60;
@@ -3907,7 +3948,9 @@ function drawBadgesPanel() {
   roundRect(ctx, px, py, pw, ph, 8); ctx.fill();
   ctx.fillStyle = '#333'; ctx.font = 'bold 16px sans-serif'; ctx.textAlign = 'left';
   ctx.fillText('🏅 徽章 & 成就', px + 12, py + 22);
-  ctx.fillStyle = '#c00'; ctx.fillRect(px + pw - 16, py + 6, 10, 10);
+  ctx.fillStyle = '#c00'; roundRect(ctx, px + pw - 36, py + 4, 28, 28, 6); ctx.fill();
+  ctx.fillStyle = '#fff'; ctx.font = 'bold 18px sans-serif'; ctx.textAlign = 'center';
+  ctx.fillText('×', px + pw - 22, py + 24); ctx.textAlign = 'left';
 
   const items = Object.entries(BADGES);
   items.forEach(([id, b], i) => {
@@ -3926,6 +3969,16 @@ function drawBadgesPanel() {
       ctx.fillText(new Date(badges[id].at).toLocaleDateString(), cx + 35, cy + 40);
     }
   });
+}
+
+// 徽章面板点击处理（此前缺失：面板打得开却点不掉）
+function clickBadgesPanel(x, y) {
+  if (!badgesPanelOpen) return false;
+  const px = 40, py = 20, pw = W - 80;
+  if (x >= px + pw - 36 && x <= px + pw - 8 && y >= py + 4 && y <= py + 32) {
+    closeBadgesPanel(); return true;
+  }
+  return true; // 面板内其他点位只消费掉，不穿透到游戏
 }
 
 // ============ v1.8 模块 end ============
@@ -5172,7 +5225,6 @@ function render() {
   drawDanceFrogs();
   tickDecorParticles();
   drawDecorParticles();
-  drawDecorPanel();
   drawHero();
   for (const a of bits) R(a.x - camera, a.y, a.r, a.r, a.c);
   ctx.textAlign = 'center';
@@ -5183,6 +5235,7 @@ function render() {
     ctx.fillStyle = '#375645';
     ctx.fillText(l.n, l.x - camera, l.y)
   }
+  drawDecorPanel(); drawBadgesPanel(); // v1.9.3: 面板最后画、盖在最上层（此前英雄画在装扮面板之上压住价格；徽章面板根本没人调用，点开一片空白）
   if (mode === 'play' && noticeLeft > 0) {
     ctx.font = 'bold 10px sans-serif';
     const w = ctx.measureText(notice).width + 16;
@@ -5217,6 +5270,11 @@ function frame(now) {
     render();
     requestAnimationFrame(frame);
     return
+  }
+  // v1.9.3: 装扮/徽章面板打开时冻住游戏（此前游戏在面板后面继续跑，玩家会被挡着视线死掉）
+  if (decorPanelOpen || badgesPanelOpen) {
+    acc = 0; release();
+    render(); requestAnimationFrame(frame); return;
   }
   acc += dt;
   while (acc >= 1 / 120) {
@@ -5468,6 +5526,17 @@ function touchUp(e) {
 }
 touchPad.addEventListener('pointerdown', touchDown);
 touchPad.addEventListener('pointermove', touchMove);
+// v1.9.3: 画布点按分发（此前缺失：装扮/徽章面板打得开却点不动、关不掉，游戏还在后面跑）
+screen.addEventListener('pointerdown', e => {
+  if (!decorPanelOpen && !badgesPanelOpen) return;
+  e.preventDefault(); e.stopPropagation();
+  const rect = screen.getBoundingClientRect();
+  if (!rect.height) return;
+  const lx = (e.clientX - rect.left) * H / rect.height;
+  const ly = (e.clientY - rect.top) * H / rect.height;
+  if (decorPanelOpen) clickDecorPanel(lx, ly);
+  else if (badgesPanelOpen) clickBadgesPanel(lx, ly);
+});
 window.addEventListener('pointerup', touchUp);
 window.addEventListener('pointercancel', touchUp);
 
