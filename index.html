@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#183c35"><title>超级奶里傲</title>
+<meta name="theme-color" content="#183c35"><title>超级奶里傲 · 试玩（跳舞100%）</title>
 <style>:root {
   --ink: #1d342e;
   --shell: #193c34;
@@ -272,14 +272,14 @@ button svg {
 
 /* Fix1: intro 态按钮行（数据 + 开始冒险 同一行 flex 水平排列）*/
 .intro-btns {
-  display: flex;
-  gap: 6px;
+    display: flex;
+    gap: 4px;
   align-items: center;
   margin-top: 6px;
   pointer-events: auto
 }
 .intro-btns .action {
-  padding: 7px 14px;
+  padding: 7px 10px;
   font-size: 15px;
   font-weight: 900;
   border-radius: 8px;
@@ -785,10 +785,11 @@ kbd {
   }
 
   h1 {
-    font-size: clamp(42px, 8.5vw, 63px);
-    letter-spacing: -2px;
-    -webkit-text-stroke: 3px #204335;
-    text-shadow: 0 3px #204335, 1px 5px #204335
+    font-size: 30px;
+    letter-spacing: 0;
+    -webkit-text-stroke: 2px #204335;
+    text-shadow: 0 2px #204335;
+    transform: rotate(-2deg)
   }
 
   .introcopy p {
@@ -853,7 +854,7 @@ kbd {
 
   /* v1.9.1: 窄屏主菜单按钮行上移，避开关卡列表遮挡 */
   .introcopy {
-    top: 6%
+    top: 2%
   }
 
   .tools {
@@ -942,7 +943,7 @@ h1{font-size:clamp(44px,6vw,78px)}
 .touch .jumpbtn{right:18px;bottom:26px;width:64px;height:64px;background:#f9d65c;color:var(--ink)}
 .touch .runbtn{right:76.15px;bottom:-26.15px;width:58px;height:58px;background:#e98752;color:#fffadd}
 @media(pointer:coarse),(max-width:680px){
-  h1{font-size:clamp(38px,7.5vw,56px)}
+  h1{font-size:30px}
   .cabinet[data-mode="ready"] .stage{min-height:390px}
   .cabinet[data-mode="ready"] .touch{display:none}
   #levellist button{min-height:54px;padding:5px!important}
@@ -1003,7 +1004,7 @@ h1{font-size:clamp(44px,6vw,78px)}
 .skin-card .emoji{font-size:24px;margin-bottom:3px}
 .skin-card .price{color:#c67800;font-weight:700}
 /* 桌面快捷方式按钮 */
-.desktop-btn{display:flex;align-items:center;gap:6px;background:#183c35;color:#e6fc91;border:none;padding:10px 18px;border-radius:8px;font-weight:800;font-size:13px;cursor:pointer;box-shadow:0 4px 0 #0e2a24;margin-top:14px}
+.desktop-btn{display:inline-flex;align-items:center;gap:6px;background:#183c35;color:#e6fc91;border:none;padding:5px 10px;border-radius:8px;font-weight:800;font-size:12px;cursor:pointer;box-shadow:0 3px 0 #0e2a24;margin-top:4px;pointer-events:auto}
 .desktop-btn:disabled{opacity:.5;cursor:default}
 /* safe-top 适配 */
 @media(padding-top:env(safe-area-inset-top)){.hud{padding-top:calc(8px + env(safe-area-inset-top))}}
@@ -1027,7 +1028,7 @@ h1{font-size:clamp(44px,6vw,78px)}
 <section class="cabinet" id="game" aria-label="超级奶里傲游戏机" data-mode="ready" data-pose="walk">
 <div class="hud"><div class="world"><span class="worldtag">WORLD 1-1</span><span class="levelname">蘑菇山谷</span></div><div class="stats"><span class="stat" title="金币" aria-label="金币"><svg class="ico"><use href="#i-coin"/></svg><b id="coins">00</b></span><span class="stat" title="生命" aria-label="生命"><svg class="ico"><use href="#i-heart"/></svg><b id="lives">3</b></span><span class="stat runflag" id="runflag" hidden>跑步</span><span class="stat scoretag" title="分数"><span class="muted">SCORE</span><b id="score">000000</b></span><button class="pause" id="pause" aria-label="暂停游戏" title="暂停 / 继续（P）" disabled><svg class="ico"><use href="#i-pause"/></svg></button></div></div>
 <div class="stage" id="stage"><canvas id="screen" tabindex="0" role="img" aria-label="横向卷轴游戏画面。方向键移动，空格跳跃，P 暂停。"></canvas>
-<div class="title-layer" id="intro"><div class="introcopy"><span class="eng" lang="en">SUPER NAI LI AO</span><h1>超级奶里傲</h1><p>顶砖块，捡金币，一路笑到终点！</p><p class="recordline" id="recordline" style="font-size:11px;line-height:1.4;word-break:keep-all;margin:2px 0 4px;opacity:.78;"></p><div class="intro-btns"><button class="action" id="start" disabled><i class="playicon"></i><span>开始冒险</span></button><button class="tool" id="leaderboard-btn" type="button">🏆 排行榜</button><button class="tool" id="atlas-btn" type="button">🎨 图鉴</button><button class="tool" id="datapanel-btn" type="button">📊 数据</button></div></div><div id="levellist"></div><button class="desktop-btn" id="desktop-btn" type="button" hidden>📲 添加到桌面</button><div class="introart"><canvas id="poster" aria-label="捧腹大笑的黄色主角"></canvas></div><i class="haha">HA!</i></div>
+<div class="title-layer" id="intro"><div class="introcopy"><span class="eng" lang="en">SUPER NAI LI AO</span><h1>超级奶里傲</h1><p>顶砖块，捡金币，一路笑到终点！</p><p class="recordline" id="recordline" style="font-size:11px;line-height:1.4;word-break:keep-all;margin:2px 0 4px;opacity:.78;"></p><div class="intro-btns"><button class="action" id="start" disabled><i class="playicon"></i><span>开始冒险</span></button><button class="tool" id="leaderboard-btn" type="button">🏆 排行榜</button><button class="tool" id="atlas-btn" type="button">🎨 图鉴</button><button class="tool" id="datapanel-btn" type="button">📊 数据</button></div><button class="desktop-btn" id="desktop-btn" type="button" hidden>📲 添加到桌面</button></div><div id="levellist"></div><div class="introart"><canvas id="poster" aria-label="捧腹大笑的黄色主角"></canvas></div><i class="haha">HA!</i></div>
 <div class="modal" id="modal" hidden><div class="card"><label id="cardcap"></label><h2 id="cardtitle"></h2><p id="carddesc"></p><button id="next" class="action" hidden>下一关</button><button id="primary" class="action"></button><button id="restart" class="secondary" hidden>重新开始</button><button id="home" class="secondary">返回主页</button></div></div></div></div>
 <!-- 第三轮: 本地数据面板 -->
 <div class="modal" id="datapanel" hidden style="z-index:30"><div class="card" style="max-height:90vh;overflow-y:auto"><label>本地数据面板</label><h2>盲测数据（只读）</h2><div id="datapanel-body" style="font-size:12px;line-height:1.7;word-break:keep-all;"></div><button id="datapanel-close" class="secondary">关闭</button></div></div><div class="modal" id="settings-modal" hidden style="z-index:30"><div class="modal-inner"><h2>⚙ 设置</h2><div class="row"><span class="label">音效</span><div class="switch" id="sw-sound"></div></div><div class="row"><span class="label">震动</span><div class="switch" id="sw-vibrate"></div></div><div class="row"><span class="label">按键大小</span><div><button class="tool" id="btn-size-s">小</button> <button class="tool" id="btn-size-m">中</button> <button class="tool" id="btn-size-l">大</button></div></div><div class="row"><span class="label">新关默认跑步</span><div class="switch" id="sw-rundefault"></div></div><div class="row"><span class="label">清除本地存档</span><button class="tool" id="btn-clear-local" style="background:#e05555;color:#fff">清除</button></div><div class="row"><span class="label">云短码</span><div><button class="tool" id="btn-export-code">导出</button> <button class="tool" id="btn-import-code">导入</button></div></div><div class="row"><span class="label">删档重开</span><button class="tool" id="btn-wipe-all" style="background:#e05555;color:#fff">删档</button></div><div class="row"><span class="label">版本</span><span class="val">v1.7 · 大笑山谷</span></div><div style="margin-top:14px;text-align:center"><button class="action" id="settings-close">关闭</button></div></div></div>
@@ -3267,14 +3268,14 @@ function rollDance() {
   danceState.challengeId = levelKey; // 新挑战 id
   danceState.consumed = false;
   // 先尝试恢复（刷新不重抽）
-  if (restoreDanceRoll()) {
+  if (false && restoreDanceRoll()) { // TRIAL-ONLY: always fresh roll
     if (danceState.hit && !danceState.consumed) spawnDanceFrogs();
     return;
   }
   danceState.rolled = true;
   // ========== 概率门控 ==========
   // 主人要求当前拉满 100% 用于测试
-  danceState.hit = Math.random() < 0.10;
+  danceState.hit = Math.random() < 1.0; // TRIAL-ONLY: 100% for dance testing
   // ============================
   if (danceState.hit) {
     const spots = DANCE_SPOTS[currentLevelIdx] || [200, 950, 2200];
@@ -3763,8 +3764,15 @@ console.log('[v1.8] 跳舞事件+装饰+战报+徽章+成就 模块加载完成'
 let decorPanelOpen = false;
 let decorPanelAdLeft = 5; // 今日广告剩余（加载时算）
 
+function syncCanvasPanelOverlay() {
+  var open = decorPanelOpen || badgesPanelOpen;
+  var intro = document.getElementById('intro');
+  if (intro) intro.hidden = open ? true : (mode !== 'ready');
+  var hud = document.querySelector('.hud');
+  if (hud) hud.style.display = open ? 'none' : '';
+}
 function openDecorPanel() {
-  decorPanelOpen = true;
+  decorPanelOpen = true; syncCanvasPanelOverlay();
   const today = new Date().toDateString();
   try {
     const dc = parseInt(localStorage.getItem('bellybounce-ad-daily-' + today) || '0', 10);
@@ -3772,16 +3780,16 @@ function openDecorPanel() {
   } catch(e) { decorPanelAdLeft = 5; }
 }
 
-function closeDecorPanel() { decorPanelOpen = false; }
+function closeDecorPanel() { decorPanelOpen = false; syncCanvasPanelOverlay(); }
 
 // 渲染装扮面板（canvas 覆盖层）
 function drawDecorPanel() {
   if (!decorPanelOpen) return;
   // 背景遮罩
   ctx.fillStyle = 'rgba(0,0,0,0.6)';
-  ctx.fillRect(0, 0, BW, BH);
+  ctx.fillRect(0, 0, W, H);
   // 面板
-  const px = 40, py = 20, pw = BW - 80, ph = BH - 40;
+  const px = 40, py = 20, pw = W - 80, ph = H - 40;
   ctx.fillStyle = '#fff';
   roundRect(ctx, px, py, pw, ph, 8); ctx.fill();
   ctx.strokeStyle = '#333'; ctx.lineWidth = 2; roundRect(ctx, px, py, pw, ph, 8); ctx.stroke();
@@ -3830,7 +3838,7 @@ function drawDecorPanel() {
 // 装扮面板点击处理
 function clickDecorPanel(x, y) {
   if (!decorPanelOpen) return false;
-  const px = 40, py = 20, pw = BW - 80, ph = BH - 40;
+  const px = 40, py = 20, pw = W - 80, ph = H - 40;
   // 关闭按钮
   if (x >= px + pw - 16 && x <= px + pw - 6 && y >= py + 6 && y <= py + 16) {
     decorPanelOpen = false; return true;
@@ -3877,14 +3885,14 @@ function roundRect(c, x, y, w, h, r) {
 
 // ============ v1.8 徽章页 ============
 let badgesPanelOpen = false;
-function openBadgesPanel() { badgesPanelOpen = true; }
-function closeBadgesPanel() { badgesPanelOpen = false; }
+function openBadgesPanel() { badgesPanelOpen = true; syncCanvasPanelOverlay(); }
+function closeBadgesPanel() { badgesPanelOpen = false; syncCanvasPanelOverlay(); }
 
 function drawBadgesPanel() {
   if (!badgesPanelOpen) return;
   ctx.fillStyle = 'rgba(0,0,0,0.6)';
-  ctx.fillRect(0, 0, BW, BH);
-  const px = 40, py = 20, pw = BW - 80, ph = BH - 40;
+  ctx.fillRect(0, 0, W, H);
+  const px = 40, py = 20, pw = W - 80, ph = H - 40;
   ctx.fillStyle = '#fff';
   roundRect(ctx, px, py, pw, ph, 8); ctx.fill();
   ctx.fillStyle = '#333'; ctx.font = 'bold 16px sans-serif'; ctx.textAlign = 'left';
