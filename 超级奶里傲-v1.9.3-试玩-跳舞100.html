@@ -1617,6 +1617,8 @@ function setMode(m) {
     ['#cardcap', '#cardtitle', '#carddesc', '#primary'].forEach((sel, i) => $(sel).textContent = d[i]);
     $('#restart').hidden = m !== 'paused';
     $('#announce').textContent = d[1];
+    // v1.9.3: 先清掉上一局通关残留的广告按钮（只在 won/over 时重加），否则暂停弹层会多出两枚按钮、把继续/重开/主页顶出屏幕被截断
+    document.querySelectorAll('.ad-btn').forEach(b => b.remove());
     // v1.7: 通关/失败弹层加广告按钮
     if (m === 'won' || m === 'over') {
       addAdButtonsToModal(m);
